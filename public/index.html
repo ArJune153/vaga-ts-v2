@@ -1,25 +1,26 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <link rel="icon" href="/vaga-mini.png" />
+  <link rel="icon" href="/nagared-mini.png" />
 
   <title>VAGA</title>
 
-  <!-- Meta Multiple Pixel Code -->
+  <!-- Facebook Multiple Pixel Code -->
   <script>
-    !function(f,b,e,v,n,t,s){
-      if(f.fbq)return;
+    !function(f,b,e,v,n,t,s) {
+      if(f.fbq) return;
       n=f.fbq=function(){
-        n.callMethod?
-        n.callMethod.apply(n,arguments):n.queue.push(arguments)
+        n.callMethod ?
+        n.callMethod.apply(n,arguments) :
+        n.queue.push(arguments)
       };
-      if(!f._fbq)f._fbq=n;
+      if(!f._fbq) f._fbq=n;
       n.push=n;
       n.loaded=!0;
       n.version='2.0';
@@ -29,11 +30,11 @@
       t.src=v;
       s=b.getElementsByTagName(e)[0];
       s.parentNode.insertBefore(t,s)
-    }(window, document, 'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
+    }(window, document,"script",
+      "https://connect.facebook.net/en_US/fbevents.js");
 
-    // ตั้งค่า Pixel ID
-    fbq('init', '2235965653989345'); // Pixel 1
+    // Facebook Pixel IDs
+    fbq('init', '1636086581054440'); // Pixel 1
     fbq('init', 'PIXEL_ID_2');       // Pixel 2
     fbq('init', 'PIXEL_ID_3');       // Pixel 3
 
@@ -41,7 +42,7 @@
     fbq('track', 'PageView');
 
   </script>
-  <!-- End Meta Multiple Pixel Code -->
+  <!-- End Facebook Multiple Pixel Code -->
 
 </head>
 <body>
@@ -49,10 +50,9 @@
   <div id="app"></div>
 
   <noscript>
-
     <!-- Pixel 1 -->
     <img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=2235965653989345&ev=PageView&noscript=1"/>
+      src="https://www.facebook.com/tr?id=1636086581054440&ev=PageView&noscript=1"/>
 
     <!-- Pixel 2 -->
     <img height="1" width="1" style="display:none"
@@ -61,7 +61,6 @@
     <!-- Pixel 3 -->
     <img height="1" width="1" style="display:none"
       src="https://www.facebook.com/tr?id=PIXEL_ID_3&ev=PageView&noscript=1"/>
-
   </noscript>
 
 </body>
